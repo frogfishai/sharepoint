@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "20.20.0",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.12.0"
+    },
+    "version": "1.19.0",
+    "libraryName": "goodbye-world",
+    "libraryId": "f540c9bc-82c4-4cad-a763-2a1aa6877130",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "GoodbyeWorld",
+    "solutionShortDescription": "GoodbyeWorld description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "goodbye-world-client-side-solution",
+    "id": "f540c9bc-82c4-4cad-a763-2a1aa6877130",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.19.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "GoodbyeWorld description"
+      },
+      "longDescription": {
+        "default": "GoodbyeWorld description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "goodbye-world Feature",
+        "description": "The feature that activates elements of the goodbye-world solution.",
+        "id": "fd662a29-f5fe-4e02-930e-d3d237b46287",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/goodbye-world.sppkg"
+  }
+}
